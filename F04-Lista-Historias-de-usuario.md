@@ -1,0 +1,13 @@
+| Código| Nombre | Descripción | Responsable | 
+|-------------------------|---------------|-------------------------|----|
+| [<< HUAAA >>](<< HUAAA >>) | << Nombre >>  | <<Descripción>>| @Usuario |
+| [<< HUAAA >>](<< HUAAA >>) | << Nombre >>  | <<Descripción>>| @Usuario |
+
+
+### Revisión 
+| Criterio| Comentario| Realizado por| Solucionado| 
+|-------------------------|---------------|-------------------------|----|
+| Forma | << Comentario >> | @usuario| << Si/No >> |
+| Completo | << Comentario >> | @usuario| << Si/No >> |
+| Consistente | << Comentario >> | @usuario| << Si/No >> |
+| Independiente | << Comentario >> | @usuario| << Si/No >> |
