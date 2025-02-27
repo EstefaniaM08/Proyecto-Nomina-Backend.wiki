@@ -6,29 +6,28 @@ Innovatech es una aplicación móvil para la gestión de nómina, está diseñad
 
 ## Objetivos
 
-- **Optimizar la Gestión del Tiempo:** Facilitar la planificación diaria y el cumplimiento de fechas importantes.
-- **Organizar Tareas de Todo Tipo:** Permitir la creación, edición y seguimiento de tareas y proyectos con fechas de vencimiento, prioridades y categorías.
-- **Proporcionar Recordatorios Inteligentes:** Ofrecer notificaciones personalizadas para mantener a los usuarios informados sobre plazos y eventos clave.
-- **Visualizar el Progreso:** Presentar gráficos y estadísticas sobre el avance en tareas y objetivos establecidos para una mejor gestión personal.
+El objetivo principal del proyecto es desarrollar una aplicación móvil eficiente y fácil de usar que optimice la gestión de nómina en las empresas, reduciendo la carga administrativa y mejorando la transparencia y accesibilidad de la información para los empleados.
 
+## Objetivos específicos
+
+- Facilitar el acceso a la información salarial y de beneficios para los empleados en tiempo real.
+- Automatizar el cálculo y procesamiento de la nómina, minimizando errores manuales.
+- Mejorar la eficiencia operativa de los departamentos de Recursos Humanos mediante la digitalización de procesos.
+- Garantizar la seguridad y confidencialidad de los datos mediante autenticación y cifrado de información.
 
 ## Funciones Principales
 
-- **Registro y Perfil del Usuario:**
-  - Creación de cuentas, actualización de perfiles y ajuste de preferencias de planificación.
+1. **Gestión de Empleados**
 
-- **Planificación de Rutinas:**
-  - Visualización de un calendario integrado, gestión de tareas y eventos.
+Permite el registro, modificación y eliminación de información de empleados, incluyendo datos personales, contratos y beneficios.
 
-- **Gestión de Tareas:**
-  - Seguimiento de proyectos, metas y responsabilidades con integración en el calendario.
+2. Cálculo Automático de Nómina
 
-- **Visualización del Progreso:**
-  - Gráficos y estadísticas detalladas sobre el avance en diferentes áreas.
+Automatiza el cálculo de salarios basado en asistencia, deducciones, bonificaciones y horas extras.
 
-- **Integraciones Útiles:**
-  - Sincronización con calendarios externos como Google Calendar y Outlook.
-  - Opción para adjuntar notas y documentos importantes.
+3. Generación y Consulta de Recibos de Pago
+
+Facilita la consulta de empleados y generación de comprobantes de pago, con la opción de descargarlos en formato PDF.
 
 ## Requisitos Clave
 
