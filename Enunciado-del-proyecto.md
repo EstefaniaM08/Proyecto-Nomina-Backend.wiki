@@ -47,11 +47,11 @@ El objetivo principal del proyecto es desarrollar una aplicación móvil eficien
 
 ## Cronograma del Proyecto
 
-- **Planificación:** 2 semanas
-- **Diseño:** 4 semanas
-- **Desarrollo:** 8 semanas
-- **Pruebas:** 4 semanas
-- **Despliegue:** 2 semanas
+- **Planificación:**  semanas
+- **Diseño:**  semanas
+- **Desarrollo:**  semanas
+- **Pruebas:**  semanas
+- **Despliegue:**  semanas
 
 ## Beneficios Clave
 
