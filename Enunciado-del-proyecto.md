@@ -1,4 +1,4 @@
-# App Nomina
+# App Nomina Innovatech 
 
 ## Descripción del Proyecto
 
@@ -36,13 +36,13 @@ El objetivo principal del proyecto es desarrollar una aplicación móvil eficien
 ## Requisitos Clave
 
 **Funcionales:**
-- Crear, editar, eliminar y buscar tareas de manera intuitiva.
-- Configurar y recibir recordatorios y notificaciones personalizadas.
-- Sincronizar y visualizar calendarios de forma integrada.
+- Crear, editar y buscar empleados de manera intuitiva.
+- Consulta y generación de Nomina.
 
 **No Funcionales:**
 - Rendimiento eficiente y sin interrupciones.
-- Alta seguridad y privacidad de los datos del usuario.
+- Seguridad y privacidad de los datos del usuario.
+- Interfaz intuitiva y de fácil navegación.
 - Accesibilidad y compatibilidad con diversas plataformas móviles.
 
 ## Cronograma del Proyecto
