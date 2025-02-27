@@ -17,17 +17,21 @@ El objetivo principal del proyecto es desarrollar una aplicación móvil eficien
 
 ## Funciones Principales
 
-1. **Gestión de Empleados**
+1. **Registro y Autenticación de Usuarios**
 
-Permite el registro, modificación y eliminación de información de empleados, incluyendo datos personales, contratos y beneficios.
+	Permite al equipo de Recursos Humanos crear una cuenta, autenticarse de forma segura y recuperar su contraseña en caso de olvido.
 
-2. Cálculo Automático de Nómina
+2. **Gestión de Empleados**
 
-Automatiza el cálculo de salarios basado en asistencia, deducciones, bonificaciones y horas extras.
+	Permite el registro, modificación y eliminación de información de empleados, incluyendo datos personales, contratos y beneficios.
 
-3. Generación y Consulta de Recibos de Pago
+3. **Cálculo Automático de Nómina**
 
-Facilita la consulta de empleados y generación de comprobantes de pago, con la opción de descargarlos en formato PDF.
+	Automatiza el cálculo de salarios basado en asistencia, deducciones, bonificaciones y horas extras.
+
+4. **Generación y Consulta de Recibos de Pago**
+
+	Facilita la consulta de empleados y generación de comprobantes de pago, con la opción de descargarlos en formato PDF.
 
 ## Requisitos Clave
 
