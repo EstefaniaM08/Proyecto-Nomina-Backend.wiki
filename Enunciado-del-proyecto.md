@@ -55,6 +55,12 @@ El objetivo principal del proyecto es desarrollar una aplicación móvil eficien
 
 ## Beneficios Clave
 
-- **Mejora de la Productividad:** Aumenta la eficiencia al proporcionar herramientas efectivas de gestión y seguimiento.
-- **Flexibilidad:** Adaptado para usuarios con diversas necesidades y estilos de vida.
-- **Experiencia Intuitiva:** Interfaz amigable que facilita la navegación y el uso continuo.
+- **Eficiencia Operativa:** Reducción del tiempo y esfuerzo en la gestión de nómina.
+
+- **Reducción de Errores:** Automatización de cálculos para minimizar errores humanos.
+
+- **Accesibilidad:** Gestión de la nómina desde cualquier dispositivo móvil en cualquier momento.
+
+- **Seguridad:** Protección de datos sensibles mediante autenticación y cifrado.
+
+- **Interfaz Intuitiva:** Fácil navegación y uso para el equipo de Recursos Humanos.
