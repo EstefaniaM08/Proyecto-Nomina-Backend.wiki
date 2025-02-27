@@ -4,7 +4,7 @@
 
 Innovatech es una aplicación móvil para la gestión de nómina, está diseñada para simplificar y automatizar el proceso de administración de pagos y beneficios de los empleados de una empresa. La solución proporcionará una interfaz intuitiva y segura que permitirá a los administradores de recursos humanos consultar información salarial, descargar comprobantes de pago, registrar, consultar y actualizar información de empleado.
 
-## Objetivos
+## Objetivo
 
 El objetivo principal del proyecto es desarrollar una aplicación móvil eficiente y fácil de usar que optimice la gestión de nómina en las empresas, reduciendo la carga administrativa y mejorando la transparencia y accesibilidad de la información para los empleados.
 
