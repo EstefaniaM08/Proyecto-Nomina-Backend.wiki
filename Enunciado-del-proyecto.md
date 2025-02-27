@@ -1,4 +1,4 @@
-# App de Planificación de Rutinas
+# App Nomina
 
 ## Descripción del Proyecto
 
