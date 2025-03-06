@@ -3,8 +3,7 @@
 | [HU001](HU001) | Registro de Administrador  | Como administrador de recursos humanos, quiero registrarme en la aplicación proporcionando mi correo y contraseña, para acceder al sistema y gestionar la nómina de los empleados.| @Vinni |
 | [HU005](HU002) | Almacenamiento Seguro de Contraseña | Como administrador que se registra, quiero que mi contraseña se almacene de forma encriptada, para garantizar la seguridad de mi cuenta.| @Vinni |
 | [HU005](HU003) | Manejo de Errores en Registro | Como administrador que intenta registrarse, quiero recibir mensajes claros si mi correo ya está registrado o mi contraseña no cumple con los requisitos, para corregirlos y completar mi registro correctamente.| @Vinni |
-| [HU005](HU004) | Inicio de Sesión  | Como administrador registrado,
-quiero iniciar sesión con mi correo y contraseña, para acceder a la plataforma y gestionar la nómina de los empleados.| @Vinni |
+| [HU005](HU004) | Inicio de Sesión  | Como administrador registrado, quiero iniciar sesión con mi correo y contraseña, para acceder a la plataforma y gestionar la nómina de los empleados.| @Vinni |
 | [HU005](HU005) | Manejo de Credenciales Incorrectas | Como administrador que intenta iniciar sesión, quiero recibir un mensaje de error si mi correo o contraseña son incorrectos, para corregir y volver a intentarlo.| @Vinni |
 | [HU005](HU006) | Registro de Empleado | Como administrador de recursos humanos, quiero registrar un nuevo empleado ingresando su información básica, para tenerlo en el sistema y gestionar su nómina.| @Vinni | 
 | [HU005](HU007) | Validación de Unicidad de Cédula y Correo | Como administrador que registra empleados, quiero que el sistema valide que la cédula y el correo no estén registrados previamente, para evitar duplicados en la base de datos.| @Vinni |
@@ -13,8 +12,7 @@ quiero iniciar sesión con mi correo y contraseña, para acceder a la plataforma
 | [HU005](HU010) | Filtro de Empleados por Área | Como administrador de recursos humanos, quiero filtrar empleados según su área de trabajo, para visualizar únicamente a los empleados de un departamento específico.| @Vinni |
 | [HU005](HU011) | Filtro de Empleados por Cargo | Como administrador de recursos humanos, quiero filtrar empleados por su cargo, para encontrar fácilmente a quienes ocupan un rol específico.| @Vinni |
 | [HU005](HU012) | Filtro de Empleados por Estado | Como administrador de recursos humanos, quiero filtrar empleados según su estado (activo o inactivo), para ver únicamente a los empleados actualmente en servicio o retirados.| @Vinni |
-| [HU005](HU013) | Combinación de Filtros | Como administrador de recursos humanos, quiero poder combinar múltiples filtros en la búsqueda,
-para obtener resultados más precisos según mis necesidades.| @Vinni |
+| [HU005](HU013) | Combinación de Filtros | Como administrador de recursos humanos, quiero poder combinar múltiples filtros en la búsqueda,para obtener resultados más precisos según mis necesidades.| @Vinni |
 | [HU005](HU014) | Búsqueda de Empleado para Modificación | Como administrador de recursos humanos, quiero buscar un empleado por su número de identificación, para acceder a su información y poder modificar sus datos.| @Vinni |
 | [HU005](HU015) | Visualización de Datos Actuales | Como administrador que modifica empleados, quiero ver todos los datos actuales del empleado antes de editarlos, para tener contexto y asegurarme de hacer cambios correctos.| @Vinni |
 | [HU005](HU016) | Edición de Datos Personales | Como administrador que modifica empleados, quiero poder actualizar los datos del empleado, para mantener la información del empleado actualizada.| @Vinni |
