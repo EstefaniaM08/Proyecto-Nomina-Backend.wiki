@@ -1,4 +1,4 @@
-### Proyecto Nomina
+### Proyecto de Gestión de Nomina
 ---
 
 
