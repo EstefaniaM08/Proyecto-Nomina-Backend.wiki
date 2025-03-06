@@ -50,15 +50,10 @@ para obtener resultados más precisos según mis necesidades.
  | @Vinni |
 | [HU005](HU024) | Generación del Desprendible de Pago | Como administrador que liquida nómina, quiero generar un desprendible de pago con todos los detalles de la nómina, para entregarlo al empleado como comprobante.
  | @Vinni |
-| [HU005](HU025) | Consulta de Nóminas por Identificación | Como administrador de recursos humanos, quiero buscar la nómina de un empleado ingresando su número de identificación, para visualizar su historial de pagos y descuentos.
- | @Vinni |
-| [HU005](HU026) | Consulta de Nóminas por Fecha de Generación | Como administrador de recursos humanos, quiero filtrar las nóminas según la fecha en que fueron generadas, para revisar los pagos realizados en un día específico.
- | @Vinni |
-| [HU005](HU027) | Consulta de Nóminas por Salario Pagado | Como administrador de recursos humanos, quiero filtrar las nóminas por el salario total pagado, para analizar los costos salariales en la empresa.
- | @Vinni |
-| [HU005](HU027) | Consulta de Nóminas por Descuentos Aplicados | Como administrador de recursos humanos, quiero filtrar las nóminas según el monto de los descuentos realizados, para revisar las deducciones aplicadas a los empleados.
- | @Vinni |
-| [HU005](HU029) | Visualización del Detalle de Nómina | Como administrador de recursos humanos, quiero ver un resumen detallado de la nómina consultada, para analizar los pagos, beneficios y descuentos aplicados a cada empleado
- | @Vinni |
+| [HU005](HU025) | Consulta de Nóminas por Identificación | Como administrador de recursos humanos, quiero buscar la nómina de un empleado ingresando su número de identificación, para visualizar su historial de pagos y descuentos.| @Vinni |
+| [HU005](HU026) | Consulta de Nóminas por Fecha de Generación | Como administrador de recursos humanos, quiero filtrar las nóminas según la fecha en que fueron generadas, para revisar los pagos realizados en un día específico.| @Vinni |
+| [HU005](HU027) | Consulta de Nóminas por Salario Pagado | Como administrador de recursos humanos, quiero filtrar las nóminas por el salario total pagado, para analizar los costos salariales en la empresa.| @Vinni |
+| [HU005](HU027) | Consulta de Nóminas por Descuentos Aplicados | Como administrador de recursos humanos, quiero filtrar las nóminas según el monto de los descuentos realizados, para revisar las deducciones aplicadas a los empleados.| @Vinni |
+| [HU005](HU029) |Visualización del Detalle de Nómina|Como administrador de recursos humanos, quiero ver un resumen detallado de la nómina consultada, para analizar los pagos, beneficios y descuentos aplicados a cada empleado| @Vinni |
 
 
