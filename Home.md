@@ -1,8 +1,8 @@
 ### Proyecto de Gestión de Nomina
 ---
 
-
-_**Es una aplicación móvil para la gestión de nómina está diseñada para simplificar y automatizar el proceso de administración de pagos y beneficios de los empleados de una empresa. La solución proporcionará una interfaz intuitiva y segura que permitirá a los administradores de recursos humanos consultar información salarial, descargar comprobantes de pago, registrar, consultar y actualizar información de empleado.**_
+## Descripción del Proyecto
+Es una aplicación móvil para la gestión de nómina está diseñada para simplificar y automatizar el proceso de administración de pagos y beneficios de los empleados de una empresa. La solución proporcionará una interfaz intuitiva y segura que permitirá a los administradores de recursos humanos consultar información salarial, descargar comprobantes de pago, registrar, consultar y actualizar información de empleado.
 
 
 
