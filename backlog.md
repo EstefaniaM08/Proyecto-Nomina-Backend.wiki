@@ -30,4 +30,7 @@
 | [HU028](HU028) | Consulta de Nóminas por Descuentos Aplicados |M |  | | | X|Edwar Aguiar|
 | [HU029](HU029) | Visualización del Detalle de Nómina | L|  | |X | |Estefania Muñoz|
 
+- PHU (Puntos Historia Usuario) Cálculo tiempo para historia de usuario pivote
+
+
 
