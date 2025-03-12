@@ -17,7 +17,7 @@
 | [HU015](HU015) | Visualización de Datos Actuales |XL |  | | X| |
 | [HU016](HU016) | Edición de Datos Personales |L |  | |X | |
 | [HU017](HU017) | Validación de Datos Modificados |M |  | |X | |
-| [HU018](HU018) | Validación de Existencia del Empleado |M |  | | X| |
+| [HU018](HU018) | Validación de Existencia del Empleado |M |  | X| | |
 | [HU019](HU019) | Cálculo Automático de Beneficios Legales | XXL|  | | X| |
 | [HU020](HU020) | Registro de Ingresos Adicionales | XL|  | | X| |
 | [HU021](HU021) | Cálculo Automático de Deducciones Legales |XXL |  | |X | |
