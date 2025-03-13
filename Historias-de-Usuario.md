@@ -13,7 +13,7 @@
 | [HU011](HU011) | Filtro de Empleados por Cargo | Como administrador de recursos humanos, quiero filtrar empleados por su cargo, para encontrar fácilmente a quienes ocupan un rol específico.| @|
 | [HU012](HU012) | Filtro de Empleados por Estado | Como administrador de recursos humanos, quiero filtrar empleados según su estado (activo o inactivo), para ver únicamente a los empleados actualmente en servicio o retirados.| @|
 | [HU013](HU013) | Combinación de Filtros | Como administrador de recursos humanos, quiero poder combinar múltiples filtros en la búsqueda,para obtener resultados más precisos según mis necesidades.| @|
-| [HU014](HU014) | Búsqueda de Empleado para Modificación | Como administrador de recursos humanos, quiero buscar un empleado por su número de identificación, para acceder a su información y poder modificar sus datos.| @|
+| [HU014](HU014) | Modificación de Empleados | Como administrador de recursos humanos, quiero buscar un empleado por su número de identificación, para acceder a su información y poder modificar sus datos.| @|
 | [HU015](HU015) | Visualización de Datos Actuales | Como administrador que modifica empleados, quiero ver todos los datos actuales del empleado antes de editarlos, para tener contexto y asegurarme de hacer cambios correctos.| @|
 | [HU016](HU016) | Edición de Datos Personales | Como administrador que modifica empleados, quiero poder actualizar los datos del empleado, para mantener la información del empleado actualizada.| @|
 | [HU017](HU017) | Validación de Datos Modificados | Como administrador que edita información de empleados, quiero que el sistema valide los datos ingresados antes de guardarlos, para evitar errores y garantizar la integridad de la información.| @|
