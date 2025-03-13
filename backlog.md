@@ -13,7 +13,7 @@
 | [HU011](HU011) | Filtro de Empleados por Cargo |M |  | | |X|Estefania Muñoz|
 | [HU012](HU012) | Filtro de Empleados por Estado |M |  | | |X |Estefania Muñoz|
 | [HU013](HU013) | Combinación de Filtros |L |  | | |X |Estefania Muñoz|
-| [HU014](HU014) | Búsqueda de Empleado para Modificación | XL|  | | X| |Edwar Aguiar|
+| [HU014](HU014) | Modificación de Empleados | XL|  | | X| |Edwar Aguiar|
 | [HU015](HU015) | Visualización de Datos Actuales |XL |  | | X| |Edwar Aguiar|
 | [HU016](HU016) | Edición de Datos Personales |L |  | |X | |Edwar Aguiar|
 | [HU017](HU017) | Validación de Datos Modificados |M |  | |X | |Edwar Aguiar|
