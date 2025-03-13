@@ -16,9 +16,9 @@
 | [HU014](HU014) | Modificación de Empleados | XL|  | X | | |Edwar Aguiar|
 | [HU015](HU015) | Visualización de Datos Actuales |XL |  | X| | |Edwar Aguiar|
 | [HU016](HU016) | Edición de Datos Personales |L |  | X| | |Edwar Aguiar|
-| [HU017](HU017) | Validación de Datos Modificados |M |  | |X | |Edwar Aguiar|
-| [HU018](HU018) | Validación de Existencia del Empleado |M |  | X| | |Estefania Muñoz|
-| [HU019](HU019) | Cálculo Automático de Beneficios Legales | XXL|  | | X| |Edwar Aguiar|
+| [HU017](HU017) | Validación de Datos Modificados |M |  | X | | |Edwar Aguiar|
+| [HU018](HU018) | Validación de Existencia del Empleado |M |  | |X | |Estefania Muñoz|
+| [HU019](HU019) | Cálculo Automático de Beneficios Legales | XXL|  | |X | |Edwar Aguiar|
 | [HU020](HU020) | Registro de Ingresos Adicionales | XL|  | | X| |Estefania Muñoz|
 | [HU021](HU021) | Cálculo Automático de Deducciones Legales |XXL |  | |X | |Edwar Aguiar|
 | [HU022](HU022) | Visualización del Resumen de Nómina |L |  | |X | |Estefania Muñoz|
@@ -28,7 +28,7 @@
 | [HU026](HU026) | Consulta de Nóminas por Fecha de Generación |M |  | | |X |Edwar Aguiar|
 | [HU027](HU027) | Consulta de Nóminas por Salario Pagado |M |  | | | X|Edwar Aguiar|
 | [HU028](HU028) | Consulta de Nóminas por Descuentos Aplicados |M |  | | | X|Edwar Aguiar|
-| [HU029](HU029) | Visualización del Detalle de Nómina | L|  | |X | |Estefania Muñoz|
+| [HU029](HU029) | Visualización del Detalle de Nómina | L|  | | | X |Estefania Muñoz|
 
 - PHU (Puntos Historia Usuario) Cálculo tiempo para historia de usuario pivote
 
