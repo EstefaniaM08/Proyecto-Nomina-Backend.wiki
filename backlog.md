@@ -8,7 +8,7 @@
 | [HU006](HU006) | Registro de Empleado | L|  |X | | |Edwar Aguiar|
 | [HU007](HU007) | Validación de Unicidad de Cédula y Correo | L|  | X| | |Edwar Aguiar|
 | [HU008](HU008) | Manejo de Errores en Registro |M |  |X | | |Edwar Aguiar|
-| [HU009](HU009) | Búsqueda de Empleados por Identificación |M |  | X|| |Estefania Muñoz|
+| [HU009](HU009) | Búsqueda de Empleados por Identificación |M |  | ||X |Estefania Muñoz|
 | [HU010](HU010) | Filtro de Empleados por Área | M|  | | |X |Estefania Muñoz|
 | [HU011](HU011) | Filtro de Empleados por Cargo |M |  | | |X|Estefania Muñoz|
 | [HU012](HU012) | Filtro de Empleados por Estado |M |  | | |X |Estefania Muñoz|
