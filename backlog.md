@@ -3,8 +3,8 @@
 | [HU001](HU001) | Registro de Administrador | L | X | | | |Edwar Aguiar|
 | [HU002](HU002) | Inicio de Sesión |L | X || | |Edwar Aguiar|
 | [HU003](HU003) | Recuperación de Contraseña | M| X || | |Edwar Aguiar|
-| [HU004](HU004) | Registro de Empleados| XL|  | X| | |Estefania Muñoz|
-| [HU005](HU005) | Consulta de Empleados |L |  | X| | |Estefania Muñoz|
+| [HU004](HU004) | Registro de Empleados| L|  | X| | |Estefania Muñoz|
+| [HU005](HU005) | Consulta de Empleados |XL |  | X| | |Estefania Muñoz|
 | [HU006](HU006) | Modificación de Datos de Empleados | L| |X| | |Edwar Aguiar|
 | [HU007](HU007) | Generación de Nómina | XXL |  | | X | |Edwar Aguiar|
 | [HU008](HU008) | Generación de Desprendible de Pago |XL | | | |X |Edwar Aguiar|
