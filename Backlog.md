@@ -12,6 +12,4 @@
 
 - PHU (Puntos Historia Usuario) Cálculo tiempo para historia de usuario pivote
 
-![Git-logo svg](https://github.com/user-attachments/assets/8575fbca-3657-4223-b68c-7766e3fbb4be)
-
 
