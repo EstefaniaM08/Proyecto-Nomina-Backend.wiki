@@ -1,12 +1,12 @@
 | Código| Nombre | Descripción | Responsable | 
 |-------------------------|---------------|-------------------------|----|
-| [HU001](HU001) | Registro de Administrador  | Como administrador de recursos humanos, quiero registrarme en la aplicación proporcionando mi correo y contraseña, para acceder al sistema y gestionar la nómina de los empleados.| @|
-| [HU002](HU002) | Registro de Administrador  | Como administrador de recursos humanos, quiero registrarme en la aplicación proporcionando mi correo y contraseña, para acceder al sistema y gestionar la nómina de los empleados.| @|
-| [HU003](HU003) | Registro de Administrador  | Como administrador de recursos humanos, quiero registrarme en la aplicación proporcionando mi correo y contraseña, para acceder al sistema y gestionar la nómina de los empleados.| @|
-| [HU004](HU004) | Registro de Administrador  | Como administrador de recursos humanos, quiero registrarme en la aplicación proporcionando mi correo y contraseña, para acceder al sistema y gestionar la nómina de los empleados.| @|
-| [HU005](HU005) | Registro de Administrador  | Como administrador de recursos humanos, quiero registrarme en la aplicación proporcionando mi correo y contraseña, para acceder al sistema y gestionar la nómina de los empleados.| @|
-| [HU006](HU006) | Registro de Administrador  | Como administrador de recursos humanos, quiero registrarme en la aplicación proporcionando mi correo y contraseña, para acceder al sistema y gestionar la nómina de los empleados.| @|
-| [HU007](HU007) | Registro de Administrador  | Como administrador de recursos humanos, quiero registrarme en la aplicación proporcionando mi correo y contraseña, para acceder al sistema y gestionar la nómina de los empleados.| @|
-| [HU008](HU008) | Registro de Administrador  | Como administrador de recursos humanos, quiero registrarme en la aplicación proporcionando mi correo y contraseña, para acceder al sistema y gestionar la nómina de los empleados.| @|
-| [HU009](HU009) | Registro de Administrador  | Como administrador de recursos humanos, quiero registrarme en la aplicación proporcionando mi correo y contraseña, para acceder al sistema y gestionar la nómina de los empleados.| @|
+| [HU001](HU001) | Registro de Administrador  | Como administrador, quiero registrarme en la aplicación proporcionando mi correo y contraseña, para acceder al sistema y gestionar la nómina y los empleados.| @|
+| [HU002](HU002) | Inicio de Sesión | Como administrador, quiero iniciar sesión con mi correo y contraseña, para acceder a la plataforma y gestionar la nómina y los empleados. | @|
+| [HU003](HU003) | Recuperación de Contraseña | Como administrador, quiero recuperar mi contraseña en caso de olvidarla, para poder acceder nuevamente al sistema sin perder mi información.| @|
+| [HU004](HU004) | Registro de Empleados  | Como administrador, quiero registrar empleados ingresando su información básica, para mantener un control organizado del personal.| @|
+| [HU005](HU005) | Consulta de Empleados | Como administrador, quiero buscar y filtrar empleados por número de identificación, área, cargo o estado, para acceder rápidamente a su información y visualizarla de manera organizada.| @|
+| [HU006](HU006) | Modificación de Datos de Empleados  | Como administrador, quiero actualizar la información de un empleado, para mantener sus datos actualizados en el sistema.| @|
+| [HU007](HU007) | Generación de Nómina | Como administrador, quiero calcular la nómina de los empleados, para registrar los pagos correspondientes de manera precisa.| @|
+| [HU008](HU008) | Generación de Desprendible de Pago  | Como administrador, quiero generar un desprendible de pago en un formato descargable, para entregar un comprobante de pago a los empleados.| @|
+| [HU009](HU009) | Consulta de Nóminas | Como administrador, quiero buscar y consultar nóminas por fecha o por empleado, para revisar los pagos realizados y mantener un registro organizado.| @|
 
