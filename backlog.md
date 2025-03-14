@@ -1,6 +1,6 @@
 | Código| HU| PHU* | Sprint1| Sprint2| Sprint3| Sprint4| Responsable|
 |-----|-----|--------|----|--|--|--|--|
-| [HU001](HU001) | Registro de Administrador | M | X | | | |Edwar Aguiar|
+| [HU001](HU001) | Registro de Administrador | L | X | | | |Edwar Aguiar|
 | [HU002](HU002) | Inicio de Sesión |L | X || | |Edwar Aguiar|
 | [HU003](HU003) | Recuperación de Contraseña | M| X || | |Edwar Aguiar|
 | [HU004](HU004) | Registro de Empleados| XL|  | X| | |Estefania Muñoz|
