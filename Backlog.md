@@ -14,4 +14,6 @@
 
 - PHU (Puntos Historia Usuario) Cálculo tiempo para historia de usuario pivote
 
-
+## Sprint Backlog (1)
+| Código| HU| PHU* |Responsable|
+|--|--|--|--|
