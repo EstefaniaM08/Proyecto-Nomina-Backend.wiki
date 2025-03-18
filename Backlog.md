@@ -40,4 +40,14 @@
 |[HU009](HU009)|Consulta de Nóminas|M|Estefania Muñoz|
 
 
+## Validación de la historia pivote
+| Código| HU| PHU* |Responsable|
+|--|--|--|--|
+|[HU007](HU007)|Generación de Nómina|XXL|Edwar Aguiar|
+|Actividades|
+|Código |Descripción | Estimación (Horas)
+|--|--|--|
+
+
+
 
