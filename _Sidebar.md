@@ -8,4 +8,4 @@
 * [Backlog](backlog)
 ---------
 #### Daily's
-* [Daily's Spring 1](Daily's Spring 1)
+* [Daily's Spring 1](Daily's-Spring-1)
