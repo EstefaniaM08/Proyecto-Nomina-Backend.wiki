@@ -1,7 +1,7 @@
 ## Product Backlog Priorizado
 
-| Código| HU| PHU* | Sprint1| Sprint2| Sprint3| Sprint4| Responsable|
-|-----|-----|--------|----|--|--|--|--|--|
+| Código | HU | PHU* | Sprint1 | Sprint2 | Sprint3 | Sprint4 | Responsable |
+|--|--|--|--|--|--|--|--|
 | [HU001](HU001) | Registro de Administrador | L | X | | | |Edwar Aguiar|
 | [HU002](HU002) | Inicio de Sesión |L | X || | |Estefania Muñoz|
 | [HU003](HU003) | Recuperación de Contraseña | M|  |X| | |Edwar Aguiar|
@@ -21,15 +21,20 @@
 |[HU002](HU002)|Inicio de Sesión|L|Estefania Muñoz|
 
 ## Sprint Backlog (2)
+| Código| HU| PHU* |Responsable|
 |--|--|--|--|
 |[HU003](HU003)|Recuperación de Contraseña|M|Edwar Aguiar|
 |[HU004](HU004)|Registro de Empleados|L|Estefania Muñoz|
 
 ## Sprint Backlog (3)
+| Código| HU| PHU* |Responsable|
+|--|--|--|--|
 |[HU005](HU005)|Consulta de Empleados|XL|Edwar Aguiar|
 |[HU006](HU006)|Modificación de Datos de Empleados|L|Estefania Muñoz|
 
 ## Sprint Backlog (4)
+| Código| HU| PHU* |Responsable|
+|--|--|--|--|
 |[HU007](HU007)|Generación de Nómina|XXL|Edwar Aguiar|
 |[HU008](HU008)|Generación de Desprendible de Pago|XL|Estefania Muñoz|
 |[HU009](HU009)|Consulta de Nóminas|M|Estefania Muñoz|
