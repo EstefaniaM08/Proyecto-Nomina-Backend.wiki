@@ -50,4 +50,24 @@
 
 
 
+# Historia de Usuario Base
+
+| **ID**  | **HU007** |
+|---------|---------|
+| **Título** | Generación de Nómina |
+| **Descripción** | |
+| **Puntos de Historia de Usuario asignados a la historia** |  |
+| **Sumatoria de Horas** |  |
+
+## Actividades
+
+| **ID** | **Descripción** | **Estimación de Horas** |
+|--------|----------------|-------------------------|
+| 1      | Diseño de arquitectura | |
+| 2      | Programar pruebas |  |
+| 3      | Construcción del front para uso del servicio | |
+| 4      | Documentación |  |
+| 5      | Build APK |  |
+
+
 
