@@ -3,8 +3,10 @@
 ## Daily 3. Fecha n-n-2025 8:00 pm
 
 **Asistentes:**  
-✅ **Estefanía Muñoz - Develop**  
-✅ **Edwar Aguiar - Develop**
+✅ **_Eldoc- Scrum master_**  
+✅ **_Goz Ader - Product owner_**  
+⬜ **_Estefanía Muñoz - Develop_**  
+⬜ **_Edwar Aguiar - Develop_** 
 
 | **HU**  | **Desarrollador** | **¿Qué hice?** | **¿Qué hago?** | **¿Qué voy a hacer?** |
 |---------|------------------|----------------|----------------|----------------------|
@@ -15,10 +17,11 @@
 
 ## Daily 2. Fecha 17-3-2025 10:00 am
 
-**Asistentes:**  
-✅ **_Eldoc Tora - Scrum master_**  
+**Asistentes:** 
+✅ **_Eldoc- Scrum master_**  
 ✅ **_Goz Ader - Product owner_**  
-⬜ **_Elsa Patero - Develop_**
+⬜ **_Estefanía Muñoz - Develop_**  
+⬜ **_Edwar Aguiar - Develop_** 
 
 | **HU**  | **Desarrollador** | **¿Qué hice?** | **¿Qué hago?** | **¿Qué voy a hacer?** |
 |---------|------------------|----------------|----------------|----------------------|
@@ -27,12 +30,13 @@
 
 ---
 
-## Daily 1. Fecha 15-3-2025 10:00 am
+## Daily 1. Fecha #-#-2025 10:00 am
 
 **Asistentes:**  
-✅ **_Eldoc Tora - Scrum master_**  
+✅ **_Eldoc- Scrum master_**  
 ✅ **_Goz Ader - Product owner_**  
-⬜ **_Elsa Patero - Develop_**
+⬜ **_Estefanía Muñoz - Develop_**  
+⬜ **_Edwar Aguiar - Develop_** 
 
 | **HU**  | **Desarrollador** | **¿Qué hice?** | **¿Qué hago?** | **¿Qué voy a hacer?** |
 |---------|------------------|----------------|----------------|----------------------|
