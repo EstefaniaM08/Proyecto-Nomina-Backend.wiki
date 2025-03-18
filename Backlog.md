@@ -50,7 +50,7 @@
 | **Puntos de Historia de Usuario asignados a la historia** |  |
 | **Sumatoria de Horas** |  |
 
-## Actividades
+### Actividades
 
 | **ID** | **Descripción** | **Estimación de Horas** |
 |--------|----------------|-------------------------|
