@@ -18,6 +18,7 @@
 ## Daily 2. Fecha 17-3-2025 10:00 am
 
 **Asistentes:** 
+
 ✅ **_Eldoc- Scrum master_**  
 ✅ **_Goz Ader - Product owner_**  
 ⬜ **_Estefanía Muñoz - Develop_**  
