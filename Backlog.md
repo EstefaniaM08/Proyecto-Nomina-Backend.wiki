@@ -46,19 +46,28 @@
 | **ID**  | **HU007** |
 |---------|---------|
 | **Título** | Generación de Nómina |
-| **Descripción** | |
-| **Puntos de Historia de Usuario asignados a la historia** |  |
-| **Sumatoria de Horas** |  |
+| **Descripción** |Como administrador, quiero calcular la nómina de los empleados, para registrar los pagos correspondientes de manera precisa. |
+| **Puntos de Historia de Usuario asignados a la historia** | 55 Puntos |
+| **Sumatoria de Horas** | 53 Horas |
 
 ### Actividades
 
 | **ID** | **Descripción** | **Estimación de Horas** |
 |--------|----------------|-------------------------|
-| 1      | Diseño de arquitectura | |
-| 2      | Programar pruebas |  |
-| 3      | Construcción del front para uso del servicio | |
-| 4      | Documentación |  |
-| 5      | Build APK |  |
+| 1      | Implementar lógica de cálculo de nómina |8 |
+| 2      | Creación de API REST | 5 |
+| 3      | Generación de PDF/Excel | 6|
+| 4      | Diseño de UI | 5 |
+| 5      | Consumo de API REST | 5 |
+| 6      | Generación de reportes descargables | 5 |
+| 7      | Creación de tabla nomina| 2 |
+| 8      | Optimización de consultas | 3 |
+| 9      | Elaboración plan de pruebas | 4 |
+| 10     | Ejecución de plan de pruebas | 5 |
+| 11     | Configurar entorno de producción | 5 |
+| 12     | Desplegar backend y frontend | 4 |
+
+
 
 
 
