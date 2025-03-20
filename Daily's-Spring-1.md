@@ -1,4 +1,4 @@
-# Dailys Sprint 1
+
 
 ## Daily 3. Fecha n-n-2025 8:00 pm
 
@@ -8,10 +8,10 @@
 ⬜ **_Estefanía Muñoz - Develop_**  
 ⬜ **_Edwar Aguiar - Develop_** 
 
-| **HU**  | **Desarrollador** | **¿Qué hice?** | **¿Qué hago?** | **¿Qué voy a hacer?** |
+| **HU**  | **Desarrollador** | **¿Qué hice?** | **¿Qué voy hacer?** | **¿Qué impedimentos tengo?** |
 |---------|------------------|----------------|----------------|----------------------|
-| [HU001](HU001) |                |  |  |  |
-| [HU002](HU002) |            |  | | |
+| [HU001](HU001) | Edwar Aguiar | Se creo el diseño de la base de datos para la tabla administrador | Implementar la lógica para registro de usuarios |  |
+| [HU002](HU002) | Estefania Muñoz | se crea endpoint para loggear | El diseño del UI | No se como encriptar la contraseña y almacenarla en la base de datos, por esta razón voy a consultarlo |
 
 ---
 
@@ -31,7 +31,7 @@
 
 ---
 
-## Daily 1. Fecha #-#-2025 10:00 am
+## Daily 1. Fecha 19-03-2025 08:00 pm
 
 **Asistentes:**  
 ✅ **_Eldoc- Scrum master_**  
