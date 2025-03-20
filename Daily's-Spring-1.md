@@ -34,8 +34,8 @@
 ## Daily 1. Fecha 19-03-2025 08:00 pm
 
 **Asistentes:**  
-✅ **_Eldoc- Scrum master_**  
-✅ **_Goz Ader - Product owner_**  
+✅ **_Estefanía Muñoz - Scrum master_**  
+✅ **_Edwar Aguiar - Product owner_**  
 ⬜ **_Estefanía Muñoz - Develop_**  
 ⬜ **_Edwar Aguiar - Develop_** 
 
