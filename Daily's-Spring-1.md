@@ -25,8 +25,9 @@
 
 | **HU**  | **Desarrollador** | **¿Qué hice?** | **¿Qué voy hacer?** | **¿Qué impedimentos tengo?** |
 |---------|-------------------|----------------|---------------------|------------------------------|
-| [HU001](HU001) |            |  |  |  |
-| [HU002](HU002) |            |  |  |  |
+| [HU004](HU004) | Estefania Muñoz | Analicé los requisitos y estructuré la base de datos para almacenar la información de los empleados. | Implementar la funcionalidad para registrar nuevos empleados en el sistema. | Ninguno por ahora. |
+| [HU005](HU005) | Edwar Aguiar    |  Revisé los criterios de búsqueda y diseñé la estructura de los filtros. |Implementar la funcionalidad para consultar empleados   | Evaluar la mejor estrategia para optimizar las consultas |
+| [HU006](HU006) | Estefania Muñoz | Hasta el momento, no he avanzado en la implementación de la modificación de datos de empleados. |Implementar la funcionalidad para la modificación de empleados  | Ninguno por ahora.|
 
 ---
 
