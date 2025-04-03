@@ -31,7 +31,7 @@
 
 ---
 
-## Daily 1. Fecha 19-03-2025 08:00 pm
+## Daily 1. Fecha 28-03-2025 08:00 pm
 
 **Asistentes:**  
 ✅ **_Estefanía Muñoz - Scrum master_**  
