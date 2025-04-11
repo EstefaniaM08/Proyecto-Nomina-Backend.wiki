@@ -1,4 +1,18 @@
+## Daily 4. Fecha n-n-2025 8:00 pm
 
+**Asistentes:**  
+✅ **_Estefanía Muñoz - Scrum master_**  
+✅ **_Edwar Aguiar - Product owner_**  
+⬜ **_Estefanía Muñoz - Develop_**  
+⬜ **_Edwar Aguiar - Develop_** 
+
+| **HU**  | **Desarrollador** | **¿Qué hice?** | **¿Qué voy hacer?** | **¿Qué impedimentos tengo?** |
+|---------|-------------------|----------------|---------------------|------------------------------|
+| [HU004](HU004) |  Estefania Muñoz | Validación de los escenarios de éxito y error completados.  | Probar con datos desde Postman. |  |
+| [HU005](HU005) | Edwar Aguiar |  |  |  |
+| [HU006](HU006) |  Estefania Muñoz |  |  |  |
+
+---
 
 ## Daily 3. Fecha n-n-2025 8:00 pm
 
@@ -10,8 +24,9 @@
 
 | **HU**  | **Desarrollador** | **¿Qué hice?** | **¿Qué voy hacer?** | **¿Qué impedimentos tengo?** |
 |---------|-------------------|----------------|---------------------|------------------------------|
-| [HU001](HU001) |            |  |  |  |
-| [HU002](HU002) |            |  |  |  |
+| [HU004](HU004) |  Estefania Muñoz |  Se implementó lógica para mostrar mensajes de error según validaciones. | Probar con datos desde Postman. | Sin integración visual con el frontend. |
+| [HU005](HU005) | Edwar Aguiar | Se agregó filtro por número de cédula y estado activo/inactivo. | Permitir combinación de filtros. | Ninguno por ahora.  |
+| [HU006](HU006) |  Estefania Muñoz | Implementado endpoint de búsqueda de empleado y retorno de datos actuales.  | Habilitar modificación de datos.  |  Ninguno por ahora. |
 
 ---
 
@@ -25,9 +40,9 @@
 
 | **HU**  | **Desarrollador** | **¿Qué hice?** | **¿Qué voy hacer?** | **¿Qué impedimentos tengo?** |
 |---------|-------------------|----------------|---------------------|------------------------------|
-| [HU004](HU004) | Estefania Muñoz | Analicé los requisitos y estructuré la base de datos para almacenar la información de los empleados. | Implementar la funcionalidad para registrar nuevos empleados en el sistema. | Ninguno por ahora. |
-| [HU005](HU005) | Edwar Aguiar    |  Revisé los criterios de búsqueda y diseñé la estructura de los filtros. |Implementar la funcionalidad para consultar empleados   | Evaluar la mejor estrategia para optimizar las consultas |
-| [HU006](HU006) | Estefania Muñoz | Hasta el momento, no he avanzado en la implementación de la modificación de datos de empleados. |Implementar la funcionalidad para la modificación de empleados  | Ninguno por ahora.|
+| [HU004](HU004) | Estefania Muñoz | Implementar la funcionalidad para registrar nuevos empleados en el sistema. Creé la entidad, repositorio y controlador para registrar empleados. | Implementar las validaciones (correo válido, cédula numérica).| Aún no se define el diseño del formulario frontend. |
+| [HU005](HU005) | Edwar Aguiar    |  Desarrollado endpoint básico que retorna todos los empleados. |IAgregar filtros por identificación y estado.  | Evaluar la mejor estrategia para optimizar las consultas |
+| [HU006](HU006) | Estefania Muñoz |Definí el flujo de modificación en el backend. |Crear el servicio para buscar empleados por cédula. | Aún no está claro qué campos se permitirán modificar.|
 
 ---
 
@@ -41,5 +56,6 @@
 
 | **HU**  | **Desarrollador** | **¿Qué hice?** | **¿Qué voy hacer?** | **¿Qué impedimentos tengo?** |
 |---------|-------------------|----------------|---------------------|------------------------------|
-| [HU001](HU001) | Edwar Aguiar | Se creo el diseño de la base de datos para la tabla administrador | Implementar la lógica para registro de usuarios | El diseño del UI |
-| [HU002](HU002) | Estefania Muñoz | Se crea endpoint para loggear | El diseño del UI | No se como encriptar la contraseña y almacenarla en la base de datos, por esta razón voy a consultarlo |
+| [HU004](HU004) | Estefania Muñoz | Analicé los requisitos y estructuré la base de datos para almacenar la información de los empleados. | Implementar la funcionalidad para registrar nuevos empleados en el sistema. | Ninguno por ahora. |
+| [HU005](HU005) | Edwar Aguiar    |  Revisé los criterios de búsqueda y diseñé la estructura de los filtros. |Implementar la funcionalidad para consultar empleados   | Evaluar la mejor estrategia para optimizar las consultas |
+| [HU006](HU006) | Estefania Muñoz | Hasta el momento, no he avanzado en la implementación de la modificación de datos de empleados. |Implementar la funcionalidad para la modificación de empleados  | Ninguno por ahora.|
