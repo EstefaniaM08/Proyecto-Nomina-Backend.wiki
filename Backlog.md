@@ -17,8 +17,9 @@
 ## Sprint Backlog (1)
 | Código| HU| PHU* |Responsable|
 |--|--|--|--|
-|[HU001](HU001)|Registro de Administrador|L|Edwar Aguiar|
-|[HU002](HU002)|Inicio de Sesión|L|Estefania Muñoz|
+| [HU004](HU004) | Registro de Empleados| L|Estefania Muñoz|
+| [HU005](HU005) | Consulta de Empleados |XL |Edwar Aguiar|
+| [HU006](HU006) | Modificación de Datos de Empleados | L |Estefania Muñoz|
 
 ## Sprint Backlog (2)
 | Código| HU| PHU* |Responsable|
