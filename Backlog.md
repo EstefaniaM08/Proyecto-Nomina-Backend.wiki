@@ -17,26 +17,26 @@
 ## Sprint Backlog (1)
 | Código| HU| PHU* |Responsable|
 |--|--|--|--|
-| [HU001](HU001) | Registro de Administrador| L|Estefania Muñoz|
-| [HU002](HU002) | Inicio de Sesión |L |Edwar Aguiar|
-| [HU003](HU003) |  Recuperación de Contraseña | M |Estefania Muñoz|
+| [HU001](HU001) | Registro de Administrador| L|Edwar Aguiar|
+| [HU002](HU002) | Inicio de Sesión |L |Estefania Muñoz|
+| [HU003](HU003) |  Recuperación de Contraseña | M |Edwar Aguiar|
 
 ## Sprint Backlog (2)
 | Código| HU| PHU* |Responsable|
 |--|--|--|--|
-|[HU004](HU004)|Registro de Empleados|L|Edwar Aguiar|
-|[HU005](HU005)|Consulta de Empleados|XL|Estefania Muñoz|
+|[HU004](HU004)|Registro de Empleados|L|Estefania Muñoz|
+|[HU005](HU005)|Consulta de Empleados|XL|Edwar Aguiar|
 
 ## Sprint Backlog (3)
 | Código| HU| PHU* |Responsable|
 |--|--|--|--|
-|[HU006](HU006)|Modificación de Datos de Empleados|L|Edwar Aguiar|
-|[HU007](HU007)|Generación de Nómina|XXL|Estefania Muñoz|
+|[HU006](HU006)|Modificación de Datos de Empleados|L|Estefania Muñoz|
+|[HU007](HU007)|Generación de Nómina|XXL|Edwar Aguiar|
 
 ## Sprint Backlog (4)
 | Código| HU| PHU* |Responsable|
 |--|--|--|--|
-|[HU008](HU008)|Generación de Desprendible de Pago|XL|Estefania Muñoz|
+|[HU008](HU008)|Generación de Desprendible de Pago|XL|Edwar Aguiar|
 |[HU009](HU009)|Consulta de Nóminas|M|Estefania Muñoz|
 
 
