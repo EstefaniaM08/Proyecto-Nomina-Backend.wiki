@@ -25,6 +25,6 @@
 
 | **HU**  | **Desarrollador** | **¿Qué hice?** | **¿Qué voy hacer?** | **¿Qué impedimentos tengo?** |
 |---------|-------------------|----------------|---------------------|------------------------------|
-| [HU004](HU004) |  Estefania Muñoz | Validación de los escenarios de éxito y error completados.  | Probar con datos desde Postman. | Sin integración visual con el frontend. |
-| [HU005](HU005) | Edwar Aguiar | se permiten combinación de filtros.| Probar con datos desde Postman. | Sin integración visual con el frontend. |
+| [HU004](HU004) |  Estefania Muñoz | Se hicieron avances en el registro de empleados .  | se continuará con el desarrollo de la lógica para completar su implementación. | Sin integración visual con el frontend. |
+| [HU005](HU005) | Edwar Aguiar | Se hicieron avances con el módulo de búsqueda de empleados.|  se continuará con su desarrollo para completar su implementación. | Sin integración visual con el frontend. |
 
