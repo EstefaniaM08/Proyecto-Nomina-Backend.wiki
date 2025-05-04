@@ -8,9 +8,9 @@
 
 | **HU**  | **Desarrollador** | **¿Qué hice?** | **¿Qué voy hacer?** | **¿Qué impedimentos tengo?** |
 |---------|-------------------|----------------|---------------------|------------------------------|
-| [HU001](HU001) | Edwar Aguiar   | Implementar la funcionalidad para registrar nuevos empleados en el sistema. Creé la entidad, repositorio y controlador para registrar empleados. | Implementar las validaciones (correo válido, cédula numérica).| Aún no se define el diseño del formulario frontend. |
-| [HU002](HU002) | Estefania Muñoz   |  Desarrollado endpoint básico que retorna todos los empleados. |IAgregar filtros por identificación y estado.  | Evaluar la mejor estrategia para optimizar las consultas |
-| [HU003](HU003) | Edwar Aguiar  |Definí el flujo de modificación en el backend. |Crear el servicio para buscar empleados por cédula. | Aún no está claro qué campos se permitirán modificar.|
+| [HU001](HU001) | Edwar Aguiar   | Se adelanto el modulo para el registro de administradores | voy a seguir con el desarrollo del modulo para el registro de administradores| Aún no se define el diseño del formulario frontend. |
+| [HU002](HU002) | Estefania Muñoz   | Se realizaron avances en el login del administrador | Se continuara con el desarrollo del modulo | Aún no se define el diseño del formulario frontend. |
+| [HU003](HU003) | Edwar Aguiar  |Aun no se ha iniciado con la recuperación de contraseña |se iniciara con la lógica para la recuperación de contraseña | Ninguno por ahora.|
 
 ---
 
