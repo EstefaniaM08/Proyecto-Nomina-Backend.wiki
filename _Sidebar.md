@@ -9,3 +9,6 @@
 ---------
 #### Daily's
 * [Daily's Spring 1](Daily's-Spring-1)
+* [Daily's Spring 2](Daily's-Spring-2)
+* [Daily's Spring 3](Daily's-Spring-3)
+* [Daily's Spring 4](Daily's-Spring-4)
