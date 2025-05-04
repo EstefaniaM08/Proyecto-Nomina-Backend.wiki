@@ -9,9 +9,9 @@
 
 | **HU**  | **Desarrollador** | **¿Qué hice?** | **¿Qué voy hacer?** | **¿Qué impedimentos tengo?** |
 |---------|-------------------|----------------|---------------------|------------------------------|
-| [HU004](HU004) |  Estefania Muñoz |  Se implementó lógica para mostrar mensajes de error según validaciones. | Probar con datos desde Postman. | Sin integración visual con el frontend. |
-| [HU005](HU005) | Edwar Aguiar | Se agregó filtro por número de cédula y estado activo/inactivo. | Permitir combinación de filtros. | Ninguno por ahora.  |
-| [HU006](HU006) |  Estefania Muñoz | Implementado endpoint de búsqueda de empleado y retorno de datos actuales.  | Habilitar modificación de datos.  |  Ninguno por ahora. |
+| [HU004](HU004) |  Estefania Muñoz |  Se finalizó la lógica correspondiente al módulo de login, quedando completamente funcional en el backend. | se iniciará el desarrollo del módulo y la lógica para la creación y registro de empleados. | Sin integración visual con el frontend. |
+| [HU005](HU005) | Edwar Aguiar | Se terminaron los módulos de Registro de Administrador y Recuperación de Contraseña, los cuales ya están funcionando correctamente en el backend. | comenzar con el desarrollo del módulo de búsqueda de empleados, implementando los filtros correspondientes para mejorar la eficiencia en las consultas. | Sin integración visual con el frontend.  |
+
 
 ---
 
@@ -27,5 +27,4 @@
 |---------|-------------------|----------------|---------------------|------------------------------|
 | [HU004](HU004) |  Estefania Muñoz | Validación de los escenarios de éxito y error completados.  | Probar con datos desde Postman. | Sin integración visual con el frontend. |
 | [HU005](HU005) | Edwar Aguiar | se permiten combinación de filtros.| Probar con datos desde Postman. | Sin integración visual con el frontend. |
-| [HU006](HU006) |  Estefania Muñoz | Probar modificación de desde Postman. |  | Sin integración visual con el frontend. |
 
