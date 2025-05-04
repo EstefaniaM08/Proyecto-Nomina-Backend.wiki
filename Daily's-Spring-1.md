@@ -8,9 +8,9 @@
 
 | **HU**  | **Desarrollador** | **¿Qué hice?** | **¿Qué voy hacer?** | **¿Qué impedimentos tengo?** |
 |---------|-------------------|----------------|---------------------|------------------------------|
-| [HU004](HU004) | Estefania Muñoz | Implementar la funcionalidad para registrar nuevos empleados en el sistema. Creé la entidad, repositorio y controlador para registrar empleados. | Implementar las validaciones (correo válido, cédula numérica).| Aún no se define el diseño del formulario frontend. |
-| [HU005](HU005) | Edwar Aguiar    |  Desarrollado endpoint básico que retorna todos los empleados. |IAgregar filtros por identificación y estado.  | Evaluar la mejor estrategia para optimizar las consultas |
-| [HU006](HU006) | Estefania Muñoz |Definí el flujo de modificación en el backend. |Crear el servicio para buscar empleados por cédula. | Aún no está claro qué campos se permitirán modificar.|
+| [HU001](HU001) | Estefania Muñoz | Implementar la funcionalidad para registrar nuevos empleados en el sistema. Creé la entidad, repositorio y controlador para registrar empleados. | Implementar las validaciones (correo válido, cédula numérica).| Aún no se define el diseño del formulario frontend. |
+| [HU002](HU002) | Edwar Aguiar    |  Desarrollado endpoint básico que retorna todos los empleados. |IAgregar filtros por identificación y estado.  | Evaluar la mejor estrategia para optimizar las consultas |
+| [HU003](HU003) | Estefania Muñoz |Definí el flujo de modificación en el backend. |Crear el servicio para buscar empleados por cédula. | Aún no está claro qué campos se permitirán modificar.|
 
 ---
 
