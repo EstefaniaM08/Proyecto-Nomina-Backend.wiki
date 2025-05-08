@@ -25,6 +25,6 @@
 
 | **HU**  | **Desarrollador** | **¿Qué hice?** | **¿Qué voy hacer?** | **¿Qué impedimentos tengo?** |
 |---------|-------------------|----------------|---------------------|------------------------------|
-| [HU006](HU006) |  Estefania Muñoz | Se realizó la lógica para el registro de empleado y se avanzó en la pantalla del menú principal. | Se realizará la configuración del archivo .env y la configuración de la base de datos en Render. | Ninguno |
+| [HU006](HU006) |  Estefania Muñoz | Se termino el desarrollo para modificacio de empleado y se creo la pantalla de menu principal | Se realizará la configuración del archivo .env y la configuración de la base de datos en Render. | Ninguno |
 | [HU007](HU007) | Edwar Aguiar | Se avanzó en la lógica de generación de nómina, se terminó la pantalla de registro.|  Se va a empezar a crear el Docker para subir el backend a Render, y se continuará con la generación de nómina. | Impedimentos con el entendimiento de algunas leyes y la lógica para la prima. |
 
