@@ -9,8 +9,8 @@
 
 | **HU**  | **Desarrollador** | **¿Qué hice?** | **¿Qué voy hacer?** | **¿Qué impedimentos tengo?** |
 |---------|-------------------|----------------|---------------------|------------------------------|
-| [HU006](HU006) |  Estefania Muñoz |  Se finalizó la lógica correspondiente al módulo de login, quedando completamente funcional en el backend. | se iniciará el desarrollo del módulo y la lógica para la creación y registro de empleados. | Sin integración visual con el frontend. |
-| [HU007](HU007) | Edwar Aguiar | Se terminaron los módulos de Registro de Administrador y Recuperación de Contraseña, los cuales ya están funcionando correctamente en el backend. | comenzar con el desarrollo del módulo de búsqueda de empleados, implementando los filtros correspondientes para mejorar la eficiencia en las consultas. | Sin integración visual con el frontend.  |
+| [HU006](HU006) |  Estefania Muñoz | Se terminó de desarrollar el módulo de registro de empleados. Se inició la creación de las pantallas del frontend y se realizó la de Login. | Se empezará a desarrollar la lógica para la modificación de empleados y se comenzará a diseñar la pantalla del menú principal. |Ninguno. |
+| [HU007](HU007) | Edwar Aguiar | Se terminó la implementación del módulo de búsqueda de empleados y se empezó a desarrollar la pantalla de registrar empleados, integrándola con el backend. | Se va a empezar a realizar la lógica para la generación de nómina y se terminará la creación de la pantalla de registro, integrándola al backend. | Ninguno. |
 
 
 ---
