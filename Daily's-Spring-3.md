@@ -28,7 +28,7 @@
 | [HU006](HU006) |  Estefania Muñoz | Se termino el desarrollo para modificacio de empleado y se creo la pantalla de menu principal | Se realizará la configuración del archivo .env y la configuración de la base de datos en Render y creará la pantalla de busqueda de empleados y se integrara con el back| Ninguno |
 | [HU007](HU007) | Edwar Aguiar | Se avanzó en la lógica de generación de nómina, se terminó la pantalla de registro.|  Se va a empezar a crear el Docker para subir el backend a Render, y se continuará con la generación de nómina. | Impedimentos con el entendimiento de algunas leyes y la lógica para la prima. |
 
-## Daily 5. Fecha 09-04-2025 8:00 pm
+## Daily 5. Fecha 07-05-2025 8:00 pm
 
 **Asistentes:**  
 ✅ **_Estefanía Muñoz - Scrum master_**  
