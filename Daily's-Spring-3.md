@@ -15,7 +15,7 @@
 
 ---
 
-## Daily 4. Fecha 09-04-2025 8:00 pm
+## Daily 4. Fecha 29-04-2025 8:00 pm
 
 **Asistentes:**  
 ✅ **_Estefanía Muñoz - Scrum master_**  
