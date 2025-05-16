@@ -44,7 +44,7 @@
 | HU     | Desarrollador     | ¿Qué hice?                                                                                          | ¿Qué hago?                                                      | ¿Qué voy a hacer?                                                   |
 |--------|-------------------|-----------------------------------------------------------------------------------------------------|------------------------------------------------------------------|----------------------------------------------------------------------|
 | HU001  | Edwar Aguiar      | Se finalizó el controlador y la lógica del registro de administrador.                             | Probar registro en Postman.                                     | Validar manejo de errores y datos duplicados.                      |
-| HU002  | Estefania Muñoz   | Se completó la funcionalidad de login con validación de credenciales.                             | Realizar pruebas en Postman.                                    | Ajustar respuestas según estado del usuario.                       |
+| HU002  | Estefania Muñoz   | Se completó la funcionalidad de login con validación de credenciales.                             | Realizar pruebas en Postman.                                    | Ajustar respuestas.                       |
 | HU003  | Edwar Aguiar      | Se conectó servicio de recuperación con controlador.                                               | Validar el flujo completo.                                       | Probar escenario con correo válido e inválido.                     |
 
 ---
@@ -78,7 +78,7 @@
 | HU     | Desarrollador     | ¿Qué hice?                                                                                         | ¿Qué hago?                                                      | ¿Qué voy a hacer?                                                   |
 |--------|-------------------|----------------------------------------------------------------------------------------------------|------------------------------------------------------------------|----------------------------------------------------------------------|
 | HU001  | Edwar Aguiar      | Se refinaron las validaciones del registro, incluyendo control de datos vacíos.                  | Revisión general del endpoint.                                  | Verificar compatibilidad con el frontend.                          |
-| HU002  | Estefania Muñoz   | Se revisaron flujos de login desde herramientas externas.                                         | Ajustar estructura de respuesta del login.                      | Verificar integración futura con Flutter.                          |
+| HU002  | Estefania Muñoz   | Se revisaron requerimientos necesarios para empezar a trabajar front                                         | instalación de herramientas requeridas                      | Verificar integración futura con Flutter.                          |
 | HU003  | Edwar Aguiar      | Endpoint de recuperación completamente funcional en Postman.                                     | Validar consistencia del servicio.                              | Comenzar integración con vista Flutter.                            |
 
 ---
