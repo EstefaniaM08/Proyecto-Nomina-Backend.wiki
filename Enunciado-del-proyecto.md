@@ -1,4 +1,4 @@
-# App Nomina Innovatech 
+# Innovatech - Aplicación móvil para gestión de nomina 
 
 ## Descripción del Proyecto
 
@@ -14,44 +14,6 @@ El objetivo principal del proyecto es desarrollar una aplicación móvil eficien
 - Automatizar el cálculo y procesamiento de la nómina, minimizando errores manuales.
 - Mejorar la eficiencia operativa de los departamentos de Recursos Humanos mediante la digitalización de procesos.
 - Garantizar la seguridad y confidencialidad de los datos mediante autenticación y cifrado de información.
-
-## Funciones Principales
-
-1. **Registro y Autenticación de Usuarios**
-
-	Permite al equipo de Recursos Humanos crear una cuenta, autenticarse de forma segura y recuperar su contraseña en caso de olvido.
-
-2. **Gestión de Empleados**
-
-	Permite el registro, modificación y eliminación de información de empleados, incluyendo datos personales, contratos y beneficios.
-
-3. **Cálculo Automático de Nómina**
-
-	Automatiza el cálculo de salarios basado en asistencia, deducciones, bonificaciones y horas extras.
-
-4. **Generación y Consulta de Recibos de Pago**
-
-	Facilita la consulta de empleados y generación de comprobantes de pago, con la opción de descargarlos en formato PDF.
-
-## Requisitos Clave
-
-**Funcionales:**
-- Crear, editar y buscar empleados de manera intuitiva.
-- Consulta y generación de Nomina.
-
-**No Funcionales:**
-- Rendimiento eficiente y sin interrupciones.
-- Seguridad y privacidad de los datos del usuario.
-- Interfaz intuitiva y de fácil navegación.
-- Accesibilidad y compatibilidad con diversas plataformas móviles.
-
-## Cronograma del Proyecto
-
-- **Planificación:**  semanas
-- **Diseño:**  semanas
-- **Desarrollo:**  semanas
-- **Pruebas:**  semanas
-- **Despliegue:**  semanas
 
 ## Beneficios Clave
 
