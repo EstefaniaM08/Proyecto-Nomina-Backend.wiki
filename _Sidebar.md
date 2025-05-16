@@ -6,9 +6,9 @@
 * [Requerimientos](requerimientos)
 * [Historias de usuario](Historias-de-Usuario)
 * [Backlog](backlog)
-* [Backlog Sprint 1](Backlog%20Sprint%201.md)
-* [Backlog Sprint 2](Backlog Sprint 2)
-* [Backlog Sprint 3](Backlog Sprint 3)
+* [Backlog Sprint 1](Backlog-Sprint-1)
+* [Backlog Sprint 2](Backlog-Sprint-2)
+* [Backlog Sprint 3](Backlog-Sprint-3)
 
 ---------
 #### Daily's
