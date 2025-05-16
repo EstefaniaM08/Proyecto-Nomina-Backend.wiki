@@ -1,30 +1,57 @@
+## Daily 1
 
-## Daily 3. Fecha 04-04-2025 8:00 pm
+Fecha: 21-04-2025 Hora: 11:00 pm
 
-**Asistentes:**  
-✅ **_Estefanía Muñoz - Scrum master_**  
-✅ **_Edwar Aguiar - Product owner_**  
-⬜ **_Estefanía Muñoz - Develop_**  
-⬜ **_Edwar Aguiar - Develop_** 
+Asistentes:
+✅ Estefanía Muñoz - Develop
+✅ Edwar Aguiar - Develop
 
-| **HU**  | **Desarrollador** | **¿Qué hice?** | **¿Qué voy hacer?** | **¿Qué impedimentos tengo?** |
-|---------|-------------------|----------------|---------------------|------------------------------|
-| [HU004](HU004) |  Estefania Muñoz |  Se finalizó la lógica correspondiente al módulo de login, quedando completamente funcional en el backend. | se iniciará el desarrollo del módulo y la lógica para la creación y registro de empleados. | Sin integración visual con el frontend. |
-| [HU005](HU005) | Edwar Aguiar | Se terminaron los módulos de Registro de Administrador y Recuperación de Contraseña, los cuales ya están funcionando correctamente en el backend. | comenzar con el desarrollo del módulo de búsqueda de empleados, implementando los filtros correspondientes para mejorar la eficiencia en las consultas. | Sin integración visual con el frontend.  |
-
+| HU     | Desarrollador     | ¿Qué hice?                                                                                          | ¿Qué hago?                                                         | ¿Qué voy a hacer?                                                   |
+|--------|-------------------|-----------------------------------------------------------------------------------------------------|---------------------------------------------------------------------|----------------------------------------------------------------------|
+| HU004  | Estefania Muñoz   | Se revisó la base de datos y se definió datos para empleados.                         | Crear entidad, repositorio y DTO para empleados.                   | Implementar servicio de registro.                                   |
+| HU005  | Edwar Aguiar      | Se definieron los criterios de búsqueda para consulta de empleados (identificación, nombre, apellido, área, cargo). | Crear estructura del controlador y servicio de búsqueda.           | Comenzar implementación de filtros.                                |
 
 ---
 
-## Daily 4. Fecha 09-04-2025 8:00 pm
+## Daily 2
 
-**Asistentes:**  
-✅ **_Estefanía Muñoz - Scrum master_**  
-✅ **_Edwar Aguiar - Product owner_**  
-⬜ **_Estefanía Muñoz - Develop_**  
-⬜ **_Edwar Aguiar - Develop_** 
+Fecha: 24-04-2025 Hora: 11:00 pm
 
-| **HU**  | **Desarrollador** | **¿Qué hice?** | **¿Qué voy hacer?** | **¿Qué impedimentos tengo?** |
-|---------|-------------------|----------------|---------------------|------------------------------|
-| [HU004](HU004) |  Estefania Muñoz | Se hicieron avances en el registro de empleados .  | se continuará con el desarrollo de la lógica para completar su implementación. | Sin integración visual con el frontend. |
-| [HU005](HU005) | Edwar Aguiar | Se hicieron avances con el módulo de búsqueda de empleados.|  se continuará con su desarrollo para completar su implementación. | Sin integración visual con el frontend. |
+Asistentes:
+✅ Estefanía Muñoz - Develop
+✅ Edwar Aguiar - Develop
 
+| HU     | Desarrollador     | ¿Qué hice?                                                                                          | ¿Qué hago?                                                         | ¿Qué voy a hacer?                                                   |
+|--------|-------------------|-----------------------------------------------------------------------------------------------------|---------------------------------------------------------------------|----------------------------------------------------------------------|
+| HU004  | Estefania Muñoz   | Se implementaron la entidad, el repositorio y el servicio base para empleados.                     | Crear el controlador con endpoint para registrar empleados.        | Realizar pruebas del endpoint en Postman.                           |
+| HU005  | Edwar Aguiar      | Se creó el esqueleto del controlador y el servicio de búsqueda.                                   | Implementar filtro por identificación.                             | Probar el filtro con diferentes datos desde Postman.                |
+
+---
+
+## Daily 3
+
+Fecha: 26-04-2025 Hora: 11:00 pm
+
+Asistentes:
+✅ Estefanía Muñoz - Develop
+✅ Edwar Aguiar - Develop
+
+| HU     | Desarrollador     | ¿Qué hice?                                                                                          | ¿Qué hago?                                                         | ¿Qué voy a hacer?                                                   |
+|--------|-------------------|-----------------------------------------------------------------------------------------------------|---------------------------------------------------------------------|----------------------------------------------------------------------|
+| HU004  | Estefania Muñoz   | Se completó el controlador de registro y se validó persistencia en base de datos.                 | Realizar pruebas completas desde Postman.                          | Validar manejo de errores por datos faltantes o mal formateados.   |
+| HU005  | Edwar Aguiar      | Se implementaron filtros por identificación, área y cargo.                                        | Probar los filtros en Postman.                                     | Validar combinación de filtros múltiples.                          |
+
+---
+
+## Daily 4
+
+Fecha: 03-05-2025 Hora: 11:00 pm
+
+Asistentes:
+✅ Estefanía Muñoz - Develop
+✅ Edwar Aguiar - Develop
+
+| HU     | Desarrollador     | ¿Qué hice?                                                                                          | ¿Qué hago?                                                         | ¿Qué voy a hacer?                                                   |
+|--------|-------------------|-----------------------------------------------------------------------------------------------------|---------------------------------------------------------------------|----------------------------------------------------------------------|
+| HU004  | Estefania Muñoz   | Se integró el formulario de registro de empleados en Flutter y se conectó al backend.              | Validar el envío de datos y mostrar mensajes.                      | Ajustar diseño del formulario y preparar pruebas adicionales.      |
+| HU005  | Edwar Aguiar      | Se construyó la vista de consulta de empleados y se conectó con los filtros.                      | Validar resultados y ajustar presentación de datos.                | Probar comportamiento con diferentes combinaciones de filtros.     |
