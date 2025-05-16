@@ -55,3 +55,18 @@ Fecha: 03-05-2025 Hora: 11:00 pm
 |--------|-------------------|-----------------------------------------------------------------------------------------------------|---------------------------------------------------------------------|----------------------------------------------------------------------|
 | HU004  | Estefania Muñoz   | Se integró el formulario de registro de empleados en Flutter y se conectó al backend.              | Validar el envío de datos y mostrar mensajes.                      | Ajustar diseño del formulario y preparar pruebas adicionales.      |
 | HU005  | Edwar Aguiar      | Se construyó la vista de consulta de empleados y se conectó con los filtros.                      | Validar resultados y ajustar presentación de datos.                | Probar comportamiento con diferentes combinaciones de filtros.     |
+
+---
+
+## Daily 5
+
+Fecha: 04-05-2025 Hora: 11:00 pm
+
+**Asistentes:**  
+✅ **_Estefanía Muñoz - Develop_**  
+✅ **_Edwar Aguiar - Develop_** 
+
+| HU     | Desarrollador     | ¿Qué hice?                                                                                          | ¿Qué hago?                                                         | ¿Qué voy a hacer?                                                   |
+|--------|-------------------|-----------------------------------------------------------------------------------------------------|---------------------------------------------------------------------|----------------------------------------------------------------------|
+| HU005  |  Edwar Aguiar  | Se configuró la base de datos en Render y se probó la conexión desde la aplicación backend.         | Validar persistencia de datos en entorno desplegado.               | Verificar acceso desde frontend desplegado.                        |
+| HU004  |   Estefania Muñoz    | Se creó y configuró el web service del backend en Render. Se configuró el `Dockerfile`.             | Probar endpoints desde Postman apuntando a Render.                 | Validar funcionamiento desde la app Flutter.                       |
