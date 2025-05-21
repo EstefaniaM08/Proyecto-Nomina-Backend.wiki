@@ -1,4 +1,4 @@
-### Proyecto de Gestión de Nomina
+### Innovatech - Aplicación móvil para gestión de nomina
 ---
 
 ## Descripción del Proyecto
