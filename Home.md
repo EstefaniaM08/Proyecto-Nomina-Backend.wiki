@@ -13,11 +13,11 @@ Es una aplicación móvil para la gestión de nómina está diseñada para simpl
 | Vinni |vinni9@gmail.com | Asesor |
 
 ---
-### Repositorio Backend:
+### Repositorio Backend
 https://github.com/EstefaniaM08/Proyecto-Nomina-Backend
 
-### Backend desplegado en Render:
+### Backend desplegado en Render
 https://proyecto-nomina-backend.onrender.com/
 
-### Repositorio Frontend:
+### Repositorio Frontend
 https://github.com/EstefaniaM08/Proyecto-Nomina-Frontend
