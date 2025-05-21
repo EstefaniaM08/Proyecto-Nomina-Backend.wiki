@@ -1,7 +1,7 @@
-### Innovatech - Aplicación móvil para gestión de nomina
+## Innovatech - Aplicación móvil para gestión de nomina
 ---
 
-## Descripción del Proyecto
+### Descripción del Proyecto
 Es una aplicación móvil para la gestión de nómina está diseñada para simplificar y automatizar el proceso de administración de pagos y beneficios de los empleados de una empresa. La solución proporcionará una interfaz intuitiva y segura que permitirá a los administradores de recursos humanos consultar información salarial, descargar comprobantes de pago, registrar, consultar y actualizar información de empleado.
 
 
@@ -13,11 +13,11 @@ Es una aplicación móvil para la gestión de nómina está diseñada para simpl
 | Vinni |vinni9@gmail.com | Asesor |
 
 ---
-## Repositorio Backend:
+### Repositorio Backend:
 https://github.com/EstefaniaM08/Proyecto-Nomina-Backend
 
-## Backend desplegado en Render:
+### Backend desplegado en Render:
 https://proyecto-nomina-backend.onrender.com/
 
-## Repositorio Frontend:
+### Repositorio Frontend:
 https://github.com/EstefaniaM08/Proyecto-Nomina-Frontend
