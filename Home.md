@@ -12,4 +12,12 @@ Es una aplicación móvil para la gestión de nómina está diseñada para simpl
 | Estefania Muñoz Perez| emunozp1@ucentral.edu.co | Desarrollador |
 | Vinni |vinni9@gmail.com | Asesor |
 
+---
+## Repositorio backend:
+https://github.com/EstefaniaM08/Proyecto-Nomina-Backend
 
+## Backend desplegado en render:
+https://proyecto-nomina-backend.onrender.com/
+
+## Repositorio Frontend:
+https://github.com/EstefaniaM08/Proyecto-Nomina-Frontend
