@@ -9,5 +9,5 @@
 | [HU007](HU007) | Generación de Nómina Empleado | Como administrador, quiero generar la nómina de un empleado desde el aplicativo, ingresando manualmente los valores correspondientes, para registrar su pago. | Edwar Aguiar |
 | [HU008](HU008) | Generación de Desprendible de Pago | Como administrador, quiero generar un desprendible de pago en un formato descargable, para entregar un comprobante de pago a los empleados. | Edwar Aguiar |
 | [HU009](HU009) | Consulta de Nóminas | Como administrador, quiero buscar y consultar nóminas por fecha o por empleado, para revisar los pagos realizados y mantener un registro organizado. | Estefania Muñoz |
-| [HU010](HU010) | Generación de Nómina (Excel) | Como administrador, quiero generar la nómina de todos los empleados a través de un archivo Excel, para registrar los pagos masivamente usando valores como comisiones, viáticos, horas extra, entre otros. | Estefania Muñoz |
+| [HU010](HU010) | Generación de Nómina (Excel) | Como administrador, quiero generar la nómina de todos los empleados a través de un archivo Excel, para registrar los pagos masivamente usando valores como comisiones, viáticos, horas extra, entre otros. | Edwar Aguiar  |
 
