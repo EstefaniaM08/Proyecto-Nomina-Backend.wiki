@@ -27,8 +27,8 @@
 
 | HU     | Desarrollador   | ¿Qué hice?                                                                                       | ¿Qué voy a hacer?                                                    | ¿Hay algún impedimento? |
 |--------|-----------------|--------------------------------------------------------------------------------------------------|----------------------------------------------------------------------|--------------------------|
-| [HU004](HU004)  | Estefanía Muñoz | Se implementaron la entidad, el repositorio y el servicio base para empleados.                 | Realizar pruebas del endpoint en Postman.                           | Ninguno                  |
-| [HU005](HU005)  | Edwar Aguiar    | Se creó el esqueleto del controlador y el servicio de búsqueda.                                | Probar el filtro con diferentes datos desde Postman.                | Ninguno                  |
+| [HU004](HU004)  | Estefanía Muñoz | Se implementaron la entidad, el repositorio y el servicio base para empleados.                 | Realizar pruebas del endpoint en Postman.                           |Desconocimiento en manejor de relacion uno a muchos con springboot                |
+| [HU005](HU005)  | Edwar Aguiar    | Se creó el esqueleto del controlador y el servicio de búsqueda.                                | Probar el filtro con diferentes datos desde Postman.                |Desconocimiento creacion y manejo de filtros de busqueda             |
 
 ---
 
