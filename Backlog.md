@@ -11,6 +11,7 @@
 | [HU007](HU007) | Generación de Nómina | XXL |  | | X | Edwar Aguiar |
 | [HU008](HU008) | Generación de Desprendible de Pago | XL | | | X | Edwar Aguiar |
 | [HU009](HU009) | Consulta de Nóminas | M |  | | X | Estefania Muñoz |
+| [HU010](HU010) | Generación de Nómina (Excel) | M |  | | X | Edwar Aguiar|
 
 - PHU (Puntos Historia Usuario) Cálculo tiempo para historia de usuario pivote
 
