@@ -115,6 +115,6 @@
 
 | HU     | Desarrollador   | ¿Qué hice?                                                                                   | ¿Qué voy a hacer?                              | ¿Hay algún impedimento?                               |
 |--------|-----------------|----------------------------------------------------------------------------------------------|------------------------------------------------|--------------------------------------------------------|
-| HU001  | Edwar Aguiar    | Se diseñó la base de datos en PostgreSQL y se crearon tablas con relaciones.               | Crear controlador y repositorio.              | Ninguno                                                |
-| HU002  | Estefania Muñoz | Se generó el proyecto Spring Boot y se organizó estructura de carpetas.                    | Implementar autenticación básica.             | Ninguno                                                |
-| HU003  | Edwar Aguiar    | Se definió el flujo de recuperación de contraseña.                                         | Iniciar implementación del controlador.       | Ninguno                                                |
+| [HU001](HU001)| Edwar Aguiar    | Se diseñó la base de datos en PostgreSQL y se crearon tablas con relaciones.               | Crear controlador y repositorio.              | Ninguno                                                |
+| [HU002](HU002) | Estefania Muñoz | Se generó el proyecto Spring Boot y se organizó estructura de carpetas.                    | Implementar autenticación básica.             | Ninguno                                                |
+| [HU003](HU003) | Edwar Aguiar    | Se definió el flujo de recuperación de contraseña.                                         | Iniciar implementación del controlador.       | Ninguno                                                |
