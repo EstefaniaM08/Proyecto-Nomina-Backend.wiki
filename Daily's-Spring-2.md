@@ -9,7 +9,7 @@
 
 | HU     | Desarrollador   | ¿Qué hice?                                                                                       | ¿Qué voy a hacer?                                        | ¿Hay algún impedimento?            |
 |--------|-----------------|--------------------------------------------------------------------------------------------------|-----------------------------------------------------------|------------------------------------|
-| [HU006](HU006)  | Estefania Muñoz | Se consumieron los servicios de login y recuperación de contraseña desde el front, y se creó el servicio de registro de administrador   | —                                                         | —                                  |
+| [HU006](HU006)  | Estefania Muñoz | Se consumieron los servicios de login y recuperación de contraseña desde el front, y se creó el servicio de registro de empleados   | —                                                         | —                                  |
 | [HU007](HU007)  | Edwar Aguiar    | Se terminó el servicio de pago de nómina, y se realizó el consumo exitoso del servicio Registro de administrador desde el front         | —                                                         | —                                  |
 
 ---
