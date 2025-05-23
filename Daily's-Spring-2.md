@@ -9,8 +9,8 @@
 
 | HU     | Desarrollador   | ¿Qué hice?                                                                                       | ¿Qué voy a hacer?                                        | ¿Hay algún impedimento?            |
 |--------|-----------------|--------------------------------------------------------------------------------------------------|-----------------------------------------------------------|------------------------------------|
-| [HU006](HU006)  | Estefania Muñoz | Se consumieron los servicios de login y recuperación de contraseña desde el front, y se creó el servicio de registro de empleados   | —                                                         | —                                  |
-| [HU007](HU007)  | Edwar Aguiar    | Se terminó el servicio de pago de nómina, y se realizó el consumo exitoso del servicio Registro de administrador desde el front         | —                                                         | —                                  |
+| [HU009](HU009)  | Estefania Muñoz | Se consumieron los servicios de login y recuperación de contraseña desde el front, y se creó el servicio de modificacion de empleados       | Se comenzara la con la creacion del servicio de consulta de nominas y la pantalla de registro de empleados          |         Ninguno                        |
+| [HU008](HU008)  | Edwar Aguiar    | Se terminó el servicio de pago de nómina, y se realizó el consumo exitoso del servicio Registro de administrador desde el front             | Se comenzara con la logica para crear el desprendible de pago y la pantalla de consulta de empleados                |         Desconocimiento para crear un desprendible                        |
 
 ---
 
@@ -25,7 +25,7 @@
 
 | HU     | Desarrollador   | ¿Qué hice?                                                                                       | ¿Qué voy a hacer?                                        | ¿Hay algún impedimento?            |
 |--------|-----------------|--------------------------------------------------------------------------------------------------|-----------------------------------------------------------|------------------------------------|
-| [HU006](HU006)  | Estefania Muñoz | Se realizaron pantallas de login y recuperación de contraseña                            | Continuar con el consumo de servicios de login y recuperación de contraseña desde las páginas creadas, y desarrollo del servicio de Registro de empleado | Desconocimiento al no saber consumir un endpoint de Spring Boot desde el front |
+| [HU006](HU006)  | Estefania Muñoz | Se realizaron pantallas de login y recuperación de contraseña                            | Continuar con el consumo de servicios de login y recuperación de contraseña desde las páginas creadas, y desarrollo del servicio de modificacion de empleado | Desconocimiento al no saber consumir un endpoint de Spring Boot desde el front |
 | [HU007](HU007)  | Edwar Aguiar    | Avances del servicio de pago de nómina, y pantalla de Registro de Administrador         | Continuar con el servicio de pago de nómina y consumo del servicio de Registro de administrador desde la pantalla creada | Desconocimiento al no saber consumir un endpoint de Spring Boot desde el front |
 
 ---
@@ -41,8 +41,8 @@
 
 | HU     | Desarrollador   | ¿Qué hice?                                                                                       | ¿Qué voy a hacer?                                        | ¿Hay algún impedimento?            |
 |--------|-----------------|--------------------------------------------------------------------------------------------------|-----------------------------------------------------------|------------------------------------|
-| [HU006](HU006)  | Estefania Muñoz | Se creó la configuración de Flutter y el repositorio del front                            | Comenzar con el desarrollo de las pantallas de Login y recuperación de contraseña                            | —                                  |
-| [HU007](HU007)  | Edwar Aguiar    | Avances en implementación del pago de nómina, investigación sobre leyes laborales         | Continuar con la lógica de creación de nómina y pantalla de Registro de administrador                        | —                                  |
+| [HU006](HU006)  | Estefania Muñoz | Se creó la configuración de Flutter y el repositorio del front                            | Comenzar con el desarrollo de las pantallas de Login y recuperación de contraseña                            | Ninguno                                 |
+| [HU007](HU007)  | Edwar Aguiar    | Avances en implementación del pago de nómina, investigación sobre leyes laborales         | Continuar con la lógica de creación de nómina y pantalla de Registro de administrador                        | Ninguno                                 |
 
 ---
 
