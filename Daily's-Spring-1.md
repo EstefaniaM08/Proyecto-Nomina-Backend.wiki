@@ -9,10 +9,10 @@
 ✅ _Estefanía Muñoz - Develop_  
 ✅ _Edwar Aguiar - Develop_
 
-| HU     | Desarrollador   | ¿Qué hice?                                                                                       | ¿Qué hago?                                                     | ¿Qué voy a hacer?                                        |
-|--------|-----------------|--------------------------------------------------------------------------------------------------|----------------------------------------------------------------|-----------------------------------------------------------|
-| [HU004](HU004)  | Estefanía Muñoz | Se completó el controlador de registro y se validó persistencia en base de datos.              | Realizar pruebas completas desde Postman.                     | Validar manejo de errores por datos faltantes o mal formateados. |
-| [HU005](HU005)  | Edwar Aguiar    | Se implementaron filtros por identificación, área y cargo.                                     | Probar los filtros en Postman.                                | Validar combinación de filtros múltiples.                |
+| HU     | Desarrollador   | ¿Qué hice?                                                                                       | ¿Qué voy a hacer?                                                        | ¿Hay algún impedimento? |
+|--------|-----------------|--------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------|--------------------------|
+| [HU004](HU004)  | Estefanía Muñoz | Se completó el controlador de registro y se validó persistencia en base de datos.              | Validar manejo de errores por datos faltantes o mal formateados.         | Ninguno                  |
+| [HU005](HU005)  | Edwar Aguiar    | Se implementaron filtros por identificación, área y cargo.                                     | Validar combinación de filtros múltiples.                                | Ninguno                  |
 
 ---
 
@@ -25,10 +25,10 @@
 ✅ _Estefanía Muñoz - Develop_  
 ✅ _Edwar Aguiar - Develop_
 
-| HU     | Desarrollador   | ¿Qué hice?                                                                                       | ¿Qué hago?                                                     | ¿Qué voy a hacer?                                        |
-|--------|-----------------|--------------------------------------------------------------------------------------------------|----------------------------------------------------------------|-----------------------------------------------------------|
-| [HU004](HU004)  | Estefanía Muñoz | Se implementaron la entidad, el repositorio y el servicio base para empleados.                 | Crear el controlador con endpoint para registrar empleados.   | Realizar pruebas del endpoint en Postman.                |
-| [HU005](HU005)  | Edwar Aguiar    | Se creó el esqueleto del controlador y el servicio de búsqueda.                                | Implementar filtro por identificación.                        | Probar el filtro con diferentes datos desde Postman.     |
+| HU     | Desarrollador   | ¿Qué hice?                                                                                       | ¿Qué voy a hacer?                                                    | ¿Hay algún impedimento? |
+|--------|-----------------|--------------------------------------------------------------------------------------------------|----------------------------------------------------------------------|--------------------------|
+| [HU004](HU004)  | Estefanía Muñoz | Se implementaron la entidad, el repositorio y el servicio base para empleados.                 | Realizar pruebas del endpoint en Postman.                           | Ninguno                  |
+| [HU005](HU005)  | Edwar Aguiar    | Se creó el esqueleto del controlador y el servicio de búsqueda.                                | Probar el filtro con diferentes datos desde Postman.                | Ninguno                  |
 
 ---
 
@@ -41,10 +41,10 @@
 ✅ _Estefanía Muñoz - Develop_  
 ✅ _Edwar Aguiar - Develop_
 
-| HU     | Desarrollador   | ¿Qué hice?                                                                                       | ¿Qué hago?                                                     | ¿Qué voy a hacer?                                        |
-|--------|-----------------|--------------------------------------------------------------------------------------------------|----------------------------------------------------------------|-----------------------------------------------------------|
-| [HU004](HU004)  | Estefanía Muñoz | Se revisó la base de datos y se definió datos para empleados.                                  | Crear entidad, repositorio y DTO para empleados.              | Implementar servicio de registro.                        |
-| [HU005](HU005)  | Edwar Aguiar    | Se definieron los criterios de búsqueda (identificación, nombre, apellido, área, cargo).       | Crear estructura del controlador y servicio de búsqueda.      | Comenzar implementación de filtros.                      |
+| HU     | Desarrollador   | ¿Qué hice?                                                                                       | ¿Qué voy a hacer?                                        | ¿Hay algún impedimento? |
+|--------|-----------------|--------------------------------------------------------------------------------------------------|----------------------------------------------------------|--------------------------|
+| [HU004](HU004)  | Estefanía Muñoz | Se revisó la base de datos y se definió datos para empleados.                                  | Implementar servicio de registro.                        | Ninguno                  |
+| [HU005](HU005)  | Edwar Aguiar    | Se definieron los criterios de búsqueda (identificación, nombre, apellido, área, cargo).       | Comenzar implementación de filtros.                      | Ninguno                  |
 
 ---
 
@@ -112,3 +112,5 @@
 | [HU001](HU001)  | Edwar Aguiar    | Se diseñó la base de datos en PostgreSQL y se crearon tablas con relaciones.               | Crear controlador y repositorio.              | Ninguno                                                |
 | [HU002](HU002)  | Estefanía Muñoz | Se generó el proyecto Spring Boot y se organizó estructura de carpetas.                    | Implementar autenticación básica.             | Ninguno                                                |
 | [HU003](HU003)  | Edwar Aguiar    | Se definió el flujo de recuperación de contraseña.                                         | Iniciar implementación del controlador.       | Ninguno                                                |
+
+---
