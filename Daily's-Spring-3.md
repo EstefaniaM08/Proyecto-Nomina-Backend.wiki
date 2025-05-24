@@ -1,7 +1,7 @@
 
 
 
-## Daily 8. Fecha 21-05-2025 12:20 pm
+## Daily 8. Fecha 21-05-2025 9:20 pm
 
 **Asistentes:**  
 ✅ **_Estefanía Muñoz - Scrum master_**  
@@ -18,7 +18,7 @@
 ---
 
 
-## Daily 7. Fecha 21-05-2025 12:20 pm
+## Daily 7. Fecha 18-05-2025 12:20 pm
 
 **Asistentes:**  
 ✅ **_Estefanía Muñoz - Scrum master_**  
@@ -33,7 +33,7 @@
 
 ---
 
-## Daily 6. Fecha 21-05-2025 12:20 pm
+## Daily 6. Fecha 13-05-2025 12:20 pm
 
 **Asistentes:**  
 ✅ **_Estefanía Muñoz - Scrum master_**  
@@ -49,7 +49,7 @@
 ---
 
 
-## Daily 5. Fecha 21-05-2025 12:20 pm
+## Daily 5. Fecha 09-05-2025 12:20 pm
 
 **Asistentes:**  
 ✅ **_Estefanía Muñoz - Scrum master_**  
@@ -64,7 +64,7 @@
 
 ---
 
-## Daily 4. Fecha 13-05-2025 12:19 am
+## Daily 4. Fecha 06-05-2025 12:19 am
 
 **Asistentes:**  
 ✅ **_Estefanía Muñoz - Scrum master_**  
@@ -79,7 +79,7 @@
 
 ---
 
-## Daily 3. Fecha 07-05-2025 8:00 pm
+## Daily 3. Fecha 01-05-2025 8:00 pm
 
 **Asistentes:**  
 ✅ **_Estefanía Muñoz - Scrum master_**  
@@ -109,7 +109,7 @@
 
 ---
 
-## Daily 1. Fecha 23-04-2025 8:00 pm
+## Daily 1. Fecha 27-04-2025 8:00 pm
 
 **Asistentes:**  
 ✅ **_Estefanía Muñoz - Scrum master_**  
