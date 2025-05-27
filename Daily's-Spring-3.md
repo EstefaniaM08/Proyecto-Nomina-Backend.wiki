@@ -12,7 +12,7 @@
 | **HU**  | **Desarrollador** | **¿Qué hice?** | **¿Qué voy hacer?** | **¿Qué impedimentos tengo?** |
 |---------|-------------------|----------------|---------------------|------------------------------|
 | [HU009](HU009) |  Estefania Muñoz | Se creo con exito el consumo del servicio de busquena de nominas desde el front    							 | 	Se creara la pantalla para la generacion del desprendible de pago y su consumo						| 	Ninguno	 |
-| [HU008](HU008) | Edwar Aguiar 	| Se creo la logica para la creacion de nominas desde un archivo excel 	 										| 	Se creara la pantalla de generacion de nomina desde un excel 			  		  |	Ninguno	|
+| [HU010](HU010) | Edwar Aguiar 	| Se creo la logica para la creacion de nominas desde un archivo excel 	 										| 	Se creara la pantalla de generacion de nomina desde un excel 			  		  |	Ninguno	|
 
 
 ---
@@ -29,7 +29,7 @@
 | **HU**  | **Desarrollador** | **¿Qué hice?** | **¿Qué voy hacer?** | **¿Qué impedimentos tengo?** |
 |---------|-------------------|----------------|---------------------|------------------------------|
 | [HU009](HU009) |  Estefania Muñoz | Se realizo la pantalla de consulta de nominas        							 | 	Se realizara el consumo del servicio de busqueda de nominas desde el front						| 	Ninguno	 |
-| [HU008](HU008) | Edwar Aguiar 	| Se hicieron avances con la logica de creacion de nominas por archivo excel	 | 	Se finalizara la logica de creacion de nominas por archivo excel 					  		  |	Ninguno	|
+| [HU010](HU010) | Edwar Aguiar 	| Se hicieron avances con la logica de creacion de nominas por archivo excel	 | 	Se finalizara la logica de creacion de nominas por archivo excel 					  		  |	Ninguno	|
 
 ---
 
@@ -44,7 +44,7 @@
 | **HU**  | **Desarrollador** | **¿Qué hice?** | **¿Qué voy hacer?** | **¿Qué impedimentos tengo?** |
 |---------|-------------------|----------------|---------------------|------------------------------|
 | [HU009](HU009) |  Estefania Muñoz | Se termino con exito toda la pantalla de modificacion de empleados         | 	Se comenzara con la creacion de la pantalla de consulta de nominas 	  						| 	Ninguno	 |
-| [HU008](HU008) | Edwar Aguiar 	| Se termino la pantalla de generacion de nomina	 						 | 	se creara la logica para crear varias nominas al mismo tiempo desde un excel 	  		  |	Desconocimiento subir y obtener datos de un excel	|
+| [HU010](HU010) | Edwar Aguiar 	| Se termino la pantalla de generacion de nomina	 						 | 	se creara la logica para crear varias nominas al mismo tiempo desde un excel 	  		  |	Desconocimiento subir y obtener datos de un excel	|
 
 ---
 
