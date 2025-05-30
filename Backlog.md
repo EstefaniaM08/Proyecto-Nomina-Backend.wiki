@@ -18,9 +18,9 @@
 ## Validación de la historia pivote
 ### Historia de Usuario Base
 
-| **ID**  | **HU007** |
+| **ID**  | **HU010** |
 |---------|---------|
-| **Título** | Generación de Nómina |
+| **Título** | Generación de Nómina (Excel) |
 | **Descripción** |Como administrador, quiero generar la nómina de todos los empleados a través de un archivo Excel, para registrar los pagos masivamente usando valores como comisiones, viáticos, horas extra, entre otros. |
 | **Puntos de Historia de Usuario asignados a la historia** | 55 Puntos |
 | **Sumatoria de Horas** | 53 Horas |
