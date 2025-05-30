@@ -8,10 +8,10 @@
 | [HU004](HU004) | Registro de Empleados | L |  | X | | Estefania Muñoz |
 | [HU005](HU005) | Consulta de Empleados | XL |  | X | | Edwar Aguiar |
 | [HU006](HU006) | Modificación de Datos de Empleados | L |  | | X | Estefania Muñoz |
-| [HU007](HU007) | Generación de Nómina | XXL |  | | X | Edwar Aguiar |
+| [HU007](HU007) | Generación de Nómina | M |  | | X | Estefania Muñoz  |
 | [HU008](HU008) | Generación de Desprendible de Pago | XL | | | X | Edwar Aguiar |
 | [HU009](HU009) | Consulta de Nóminas | M |  | | X | Estefania Muñoz |
-| [HU010](HU010) | Generación de Nómina (Excel) | M |  | | X | Edwar Aguiar|
+| [HU010](HU010) | Generación de Nómina (Excel) | XXL |  | | X | Edwar Aguiar|
 
 - PHU (Puntos Historia Usuario) Cálculo tiempo para historia de usuario pivote
 
@@ -21,7 +21,7 @@
 | **ID**  | **HU007** |
 |---------|---------|
 | **Título** | Generación de Nómina |
-| **Descripción** |Como administrador, quiero calcular la nómina de los empleados, para registrar los pagos correspondientes de manera precisa. |
+| **Descripción** |Como administrador, quiero generar la nómina de todos los empleados a través de un archivo Excel, para registrar los pagos masivamente usando valores como comisiones, viáticos, horas extra, entre otros. |
 | **Puntos de Historia de Usuario asignados a la historia** | 55 Puntos |
 | **Sumatoria de Horas** | 53 Horas |
 
